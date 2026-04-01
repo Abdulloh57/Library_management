@@ -1,0 +1,11 @@
+.admin-split {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 20px;
+  align-items: start;
+}
+.admin-form-card { flex-shrink: 0; }
+
+@media (max-width: 700px) {
+  .admin-split { grid-template-columns: 1fr; }
+}

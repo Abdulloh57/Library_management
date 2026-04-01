@@ -1,0 +1,24 @@
+.tab-pills {
+  display: flex;
+  background: var(--fog-2);
+  border-radius: var(--r-sm);
+  padding: 3px;
+  gap: 2px;
+}
+.tab-pill {
+  padding: 6px 18px;
+  border-radius: calc(var(--r-sm) - 2px);
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  border: none;
+  background: transparent;
+  color: var(--ink-3);
+  transition: var(--transition);
+}
+.tab-pill.active {
+  background: #fff;
+  color: var(--ink);
+  box-shadow: var(--shadow-sm);
+}
+.tab-pill:hover:not(.active) { color: var(--ink); }
